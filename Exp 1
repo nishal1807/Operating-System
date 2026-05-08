@@ -1,0 +1,70 @@
+1. Command: pwd
+ Description:
+ Displays the current working directory.
+ Output:
+ /home/student
+2. Command: ls
+ Description:
+ Lists all files and directories in the current directory.
+ Output:
+ file1.txt file2.c folder1
+3. Command: cd folder1
+ Description:
+ Changes the current directory to 'folder1'.
+ Output:
+ /home/student/folder1
+4. Command: mkdir test
+ Description:
+ Creates a new directory named 'test'.
+ Output:
+ test
+5. Command: rmdir test
+ Description:
+ Removes the empty directory 'test'.
+ Output:
+ Directory removed
+6. Command: touch file.txt
+ Description:
+ Creates a new empty file named 'file.txt'.
+ Output:
+ file.txt
+7. Command: cat file.txt
+ Description:
+ Displays the contents of the file.
+ Output:
+ Hello World
+8. Command: cp file.txt copy.txt
+ Description:
+ Copies 'file.txt' into 'copy.txt'.
+ Output:
+ file.txt copy.txt
+9. Command: mv copy.txt new.txt
+ Description:
+ Renames 'copy.txt' to 'new.txt'.
+ Output:
+ new.txt
+10. Command: rm new.txt
+ Description:
+ Deletes the file 'new.txt'.
+ Output:
+ File removed
+11. Command: clear
+ Description:
+ Clears the terminal screen.
+ Output:
+ Screen cleared
+12. Command: whoami
+ Description:
+ Displays the current user name.
+ Output:
+ student
+13. Command: date
+ Description:
+ Displays the system date and time.
+ Output:
+ Mon May 4 10:30:00 IST 2026
+14. Command: echo "Hello"
+ Description:
+ Prints the given text on the terminal.
+ Output:
+ Hell
